@@ -1,6 +1,18 @@
 [
   {
     "archived": false,
+    "description": "One page about Sherlog, the on-call engineer for your AI agents, with the demo video",
+    "fork": false,
+    "has_pages": true,
+    "homepage": "https://rustamakhmedov.github.io/sherlog-website/",
+    "html_url": "https://github.com/RustamAkhmedov/sherlog-website",
+    "language": "HTML",
+    "name": "sherlog-website",
+    "pushed_at": "2026-12-21T07:18:03Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
     "description": null,
     "fork": false,
     "has_pages": true,
@@ -8,7 +20,7 @@
     "html_url": "https://github.com/RustamAkhmedov/rustamakhmedov.github.io",
     "language": "HTML",
     "name": "rustamakhmedov.github.io",
-    "pushed_at": "2026-12-20T21:39:22Z",
+    "pushed_at": "2026-12-21T05:45:02Z",
     "stargazers_count": 0
   },
   {
@@ -20,7 +32,7 @@
     "html_url": "https://github.com/RustamAkhmedov/portfolio2",
     "language": "TypeScript",
     "name": "portfolio2",
-    "pushed_at": "2026-11-28T10:27:29Z",
+    "pushed_at": "2026-12-21T13:11:24Z",
     "stargazers_count": 0
   },
   {
@@ -44,7 +56,7 @@
     "html_url": "https://github.com/RustamAkhmedov/portfolio",
     "language": "HTML",
     "name": "portfolio",
-    "pushed_at": "2026-11-28T10:27:22Z",
+    "pushed_at": "2026-12-21T13:11:18Z",
     "stargazers_count": 0
   },
   {
