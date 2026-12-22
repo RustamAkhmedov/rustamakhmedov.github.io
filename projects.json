@@ -1,6 +1,18 @@
 [
   {
     "archived": false,
+    "description": "Testversion von genUt, nur zum Ausprobieren. Wird wieder gelöscht.",
+    "fork": false,
+    "has_pages": true,
+    "homepage": "https://rustamakhmedov.github.io/genut-test/",
+    "html_url": "https://github.com/RustamAkhmedov/genut-test",
+    "language": "Python",
+    "name": "genut-test",
+    "pushed_at": "2026-12-22T13:08:24Z",
+    "stargazers_count": 0
+  },
+  {
+    "archived": false,
     "description": "One page about Sherlog, the on-call engineer for your AI agents, with the demo video",
     "fork": false,
     "has_pages": true,
@@ -20,7 +32,7 @@
     "html_url": "https://github.com/RustamAkhmedov/rustamakhmedov.github.io",
     "language": "HTML",
     "name": "rustamakhmedov.github.io",
-    "pushed_at": "2026-12-21T15:29:45Z",
+    "pushed_at": "2026-12-22T00:39:57Z",
     "stargazers_count": 0
   },
   {
